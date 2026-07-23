@@ -1,0 +1,13 @@
+[project]
+name = "handcursor"
+version = "0.1.0"
+description = "Webcam hand-tracking cursor: a decoupled pipeline of pose stages."
+requires-python = ">=3.13"
+
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+# Ship the `handcursor` package; `scripts/` stays outside it (entry points, not library code).
+include = ["handcursor*"]

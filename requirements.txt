@@ -1,0 +1,12 @@
+# M0 needs only MediaPipe. It transitively pulls in OpenCV (opencv-contrib-python)
+# and NumPy, so we deliberately do NOT list opencv-python separately —
+# having two OpenCV distributions installed at once is a classic source of
+# native-library conflicts. Let MediaPipe pin the one it was built against.
+mediapipe>=0.10.35
+
+# M1: mouse control + screen geometry.
+# pynput over pyautogui: no artificial per-call delay, built for real-time input.
+# screeninfo: enumerates monitors (x/y offset + size) — separates "where are the
+# screens" from "move the mouse", and sets up multi-monitor support later.
+pynput>=1.7
+screeninfo>=0.8

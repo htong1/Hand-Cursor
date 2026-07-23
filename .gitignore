@@ -1,0 +1,18 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+
+# Virtual env
+.venv/
+venv/
+
+# Editor / OS
+.vscode/
+.DS_Store
+
+# Project artifacts
+data/               # collected landmark samples (M5)
+models/*.pt         # trained gesture MLP weights (M5)
+models/*.task       # downloaded MediaPipe Tasks model (M0) — fetched, not authored
